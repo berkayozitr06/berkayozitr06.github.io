@@ -257,19 +257,6 @@ a:hover {
     position: relative;
 }
 
-.frame::before {
-    content: "";
-    position: absolute;
-    width: 20rem;
-    height: 20rem;
-    left: -4.5rem;
-    bottom: -7rem;
-    background: url("../images/orbits.svg") center / contain no-repeat;
-    opacity: 0.45;
-    z-index: 0;
-    pointer-events: none;
-}
-
 .frame::after {
     content: "";
     position: absolute;
@@ -727,14 +714,6 @@ a:hover {
         width: 11rem;
         order: -1;
         margin-left: 0.5rem;
-    }
-
-    .frame::before {
-        left: auto;
-        right: -8rem;
-        bottom: -3.5rem;
-        width: 15rem;
-        height: 15rem;
     }
 
     .portrait figcaption {
