@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized chemotherapy optimization — Berkay Özışık</title>
+    <meta name="description" content="Mathematical modeling, optimal control, and machine learning for personalized chemotherapy optimization.">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+<div class="wrap narrow">
+
+    <header class="site-header">
+        <a class="site-name" href="../index.html">Berkay Özışık</a>
+        <nav class="site-nav">
+            <a href="../index.html#research">Research</a>
+            <a href="index.html" aria-current="page">Projects</a>
+            <a href="../index.html#publications">Publications</a>
+            <a href="../writing/index.html">Writing</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <article class="post">
+
+            <header class="post-header">
+                <p class="kicker">Project</p>
+                <h1>Personalized chemotherapy optimization</h1>
+                <p class="post-meta">
+                    Mathematical modeling, optimal control, and machine learning<br>
+                    Since 2026 · <span class="tag">Ongoing</span> · <span class="tag">Paper in preparation</span>
+                </p>
+            </header>
+
+            <div class="post-body">
+
+                <p>
+                    Patients with the same cancer can respond very differently to the same treatment.
+                    Differences in tumor growth, drug sensitivity, and tolerance to toxicity mean that
+                    a standard protocol applied identically to everyone is not necessarily the best
+                    choice for each individual patient.
+                </p>
+
+                <p>
+                    In this project, we develop a <strong>general framework for personalized chemotherapy
+                    optimization</strong> that connects mathematical modeling, numerical optimization,
+                    statistical analysis, and interpretable machine learning, with <strong>acute myeloid
+                    leukemia (AML)</strong> as the case study.
+                </p>
+
+                <p>
+                    The disease and its treatment are described by an <strong>ODE-based
+                    pharmacokinetic/pharmacodynamic model</strong> of tumor growth, drug response, and
+                    toxicity. Rather than fixing the doses in advance, drug administration is treated as
+                    a time-dependent control variable, and an <strong>optimal control problem</strong> is
+                    solved numerically for each patient to find a dosing schedule that reduces the tumor
+                    burden while keeping toxicity under control.
+                </p>
+
+                <p>
+                    To study how these schedules differ across patients, we generate a large cohort of
+                    <strong>synthetic patients</strong> and compute an optimal schedule for each of
+                    them. The optimized schedules are then
+                    compared with <strong>standard treatment protocols</strong> and with dosing
+                    schedules that are closer to practical use.
+                </p>
+
+                <p>
+                    On top of the optimization results, <strong>statistical analysis and machine
+                    learning</strong> are used to understand which patients benefit most from
+                    personalized dosing. <strong>Decision trees</strong> provide interpretable rules
+                    that link patient characteristics to treatment outcomes, and classification methods
+                    are used to group the resulting protocols.
+                </p>
+
+                <p>
+                    The broader aim is a pipeline that goes from a mechanistic model to interpretable
+                    treatment principles and is not limited to a single disease.
+                </p>
+
+                <h2>My role</h2>
+
+                <p>
+                    Generating the synthetic patients, running the numerical optimizations, and
+                    analyzing the results.
+                </p>
+
+                <h2>Collaborators</h2>
+
+                <p>
+                    This work is carried out in collaboration with <strong>Giulia Chiari</strong>
+                    (Basque Center for Applied Mathematics, BCAM) and <strong>Marco Guerra</strong>
+                    (IMATI-CNR, Genoa).
+                </p>
+
+                <h2>Main themes</h2>
+
+                <p>
+                    Personalized medicine · pharmacokinetic/pharmacodynamic modeling · optimal control ·
+                    numerical optimization · synthetic patients · statistical analysis · decision trees ·
+                    machine learning
+                </p>
+
+            </div>
+
+            <p class="post-end"><a href="index.html">← All projects</a></p>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <span>© 2027 Berkay Özışık</span>
+        <a href="../index.html">← Home</a>
+    </footer>
+
+</div>
+</body>
+</html>
