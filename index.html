@@ -15,7 +15,7 @@
     <header class="site-header">
         <nav class="site-nav">
             <a href="#research">Research</a>
-            <a href="#projects">Projects</a>
+            <a href="projects/index.html">Projects</a>
             <a href="#publications">Publications</a>
             <a href="writing/index.html">Writing</a>
             <a href="#contact">Contact</a>
@@ -55,14 +55,14 @@
         <section class="section" id="research">
             <div class="section-head"><h2>Research</h2></div>
             <ul class="timeline">
-                <li class="current">
-                    <span class="when">2026 — Present</span>
+                <li>
+                    <span class="when">Sep 2026 — Dec 2026</span>
                     <h3 class="role">Research Intern</h3>
                     <p class="org">Basque Center for Applied Mathematics (BCAM), Bilbao, Spain</p>
                     <ul class="points">
-                        <li>Work with Giulia Chiari on mathematical modeling and patient-specific optimal control of chemotherapy for acute myeloid leukemia (AML).</li>
-                        <li>Compute personalized treatment schedules for synthetic patient cohorts using a pharmacokinetic/pharmacodynamic model and nonlinear optimization.</li>
-                        <li>Use machine learning methods, such as decision trees, to relate patient characteristics to optimal treatment outcomes.</li>
+                        <li>Worked with Giulia Chiari on mathematical modeling and patient-specific optimal control of chemotherapy for acute myeloid leukemia (AML).</li>
+                        <li>Computed personalized treatment schedules for synthetic patient cohorts using a pharmacokinetic/pharmacodynamic model and nonlinear optimization.</li>
+                        <li>Started applying machine learning methods, such as decision trees, to relate patient characteristics to treatment outcomes.</li>
                     </ul>
                 </li>
                 <li>
@@ -88,7 +88,7 @@
                     <h3 class="role">Research Team Member</h3>
                     <p class="org">Ankara University, Ankara, Türkiye</p>
                     <ul class="points">
-                        <li>Study and evaluate machine learning algorithms using computational methods in a research group supervised by Prof. Mehmet Ünver.</li>
+                        <li>Studied and evaluated machine learning algorithms using computational methods in a research group supervised by Prof. Mehmet Ünver.</li>
                     </ul>
                 </li>
             </ul>
@@ -96,74 +96,16 @@
         <!-- ===== Projects ===== -->
         <section class="section" id="projects">
             <div class="section-head"><h2>Projects</h2></div>
-            <article class="project">
-                <h3>Personalized chemotherapy optimization</h3>
-                <p class="project-subtitle">Mathematical modeling, optimal control, and machine learning</p>
-
-                <p>
-                    Patients with the same cancer can respond very differently to the same treatment.
-                    Differences in tumor growth, drug sensitivity, and tolerance to toxicity mean that
-                    a standard protocol applied identically to everyone is not necessarily the best
-                    choice for each individual patient.
-                </p>
-
-                <p>
-                    In this project, I work on a <strong>general framework for personalized chemotherapy
-                    optimization</strong> that connects mathematical modeling, numerical optimization,
-                    statistical analysis, and interpretable machine learning, with <strong>acute myeloid
-                    leukemia (AML)</strong> as the case study.
-                </p>
-
-                <p>
-                    The disease and its treatment are described by an <strong>ODE-based
-                    pharmacokinetic/pharmacodynamic model</strong> of tumor growth, drug response, and
-                    toxicity. Rather than fixing the doses in advance, drug administration is treated as
-                    a time-dependent control variable, and an <strong>optimal control problem</strong> is
-                    solved numerically for each patient to find a dosing schedule that reduces the tumor
-                    burden while keeping toxicity under control.
-                </p>
-
-                <p>
-                    To study how these schedules differ across patients, I generated a large cohort of
-                    <strong>synthetic patients</strong>, computed an optimal schedule for each of them,
-                    and analyzed the stability of the solutions. The optimized schedules are then
-                    compared with <strong>standard treatment protocols</strong> and with dosing
-                    schedules that are closer to practical use.
-                </p>
-
-                <p>
-                    On top of the optimization results, <strong>statistical analysis and machine
-                    learning</strong> are used to understand which patients benefit most from
-                    personalized dosing. <strong>Decision trees</strong> provide interpretable rules
-                    that link patient characteristics to treatment outcomes, and classification methods
-                    are used to group the resulting protocols.
-                </p>
-
-                <p>
-                    The broader aim is a pipeline that goes from a mechanistic model to interpretable
-                    treatment principles and is not limited to a single disease.
-                </p>
-
-                <p>
-                    <strong>My role:</strong> generating the synthetic patients, running the numerical
-                    optimizations, and analyzing the stability and the results of the solutions.
-                </p>
-
-                <p>
-                    This work is carried out in collaboration with <strong>Giulia Chiari</strong>
-                    (Basque Center for Applied Mathematics, BCAM) and <strong>Marco Guerra</strong>
-                    (IMATI-CNR, Genoa).
-                </p>
-
-                <p class="project-themes">
-                    <strong>Main themes:</strong> personalized medicine · pharmacokinetic/pharmacodynamic
-                    modeling · optimal control · numerical optimization · synthetic patients ·
-                    statistical analysis · decision trees · machine learning
-                </p>
-
-                <p class="project-status"><span>Ongoing</span><span>Paper in preparation</span></p>
-            </article>
+            <ul class="post-list">
+                <li>
+                    <time>Since 2026</time>
+                    <a href="projects/personalized-chemotherapy.html">Personalized chemotherapy optimization</a>
+                    <span class="tag">Ongoing</span>
+                </li>
+            </ul>
+            <p class="more"><a href="projects/index.html">All projects →</a></p>
         </section>
+
         <!-- ===== Publications ===== -->
         <section class="section" id="publications">
             <div class="section-head"><h2>Publications</h2></div>
